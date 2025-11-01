@@ -1,0 +1,33 @@
+{
+  "name": "x-crawler",
+  "version": "1.0.0",
+  "description": "Web page screenshot crawler with cron job scheduling",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "ocr": "node src/ocr.js",
+    "get-cookies": "node src/get-cookies.js"
+  },
+  "keywords": [
+    "screenshot",
+    "crawler",
+    "puppeteer",
+    "cron",
+    "tesseract"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "node-cron": "^3.0.3",
+    "puppeteer": "^21.6.1",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "tesseract.js": "^5.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0"
+  }
+}
